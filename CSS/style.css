@@ -1,0 +1,60 @@
+/* --- FILE: style.css --- */
+
+:root {
+    --primary-color: #1B5E20; /* Xanh lá đậm (Màu rừng chè) */
+    --secondary-color: #FBC02D; /* Vàng (Lúa/Hoa văn) */
+    --text-color: #333;
+    --bg-light: #f9f9f9;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Open Sans', sans-serif; }
+
+body { line-height: 1.6; color: var(--text-color); background: var(--bg-light); }
+
+/* Cấu hình chung cho Tiêu đề */
+h1, h2, h3 { font-family: 'Montserrat', sans-serif; color: var(--primary-color); margin-bottom: 15px; }
+
+/* MENU (Navigation) */
+header { background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 1000; }
+nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 15px 20px; }
+.logo { font-weight: 800; font-size: 1.5rem; text-decoration: none; color: var(--primary-color); }
+.nav-links a { margin-left: 25px; text-decoration: none; color: #555; font-weight: 600; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: var(--primary-color); border-bottom: 2px solid var(--secondary-color); }
+
+/* CONTAINER CHUNG */
+.container { max-width: 1100px; margin: 80px auto 50px; padding: 0 20px; }
+
+/* BANNER (Trang chủ) */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/banner-thai-nguyen.jpg');
+    background-size: cover; background-position: center; height: 80vh;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    color: white; text-align: center; margin-top: 60px;
+}
+.hero h1 { color: white; font-size: 3rem; text-transform: uppercase; }
+.btn-main { padding: 12px 30px; background: var(--secondary-color); color: #000; text-decoration: none; font-weight: bold; border-radius: 30px; margin-top: 20px; display: inline-block;}
+
+/* DANH SÁCH DÂN TỘC (Grid Layout) */
+.ethnic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 30px; }
+.card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+.card:hover { transform: translateY(-5px); }
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card-content { padding: 20px; text-align: center; }
+.btn-link { color: var(--primary-color); font-weight: bold; text-decoration: none; margin-top: 10px; display: inline-block; }
+
+/* TRANG CHI TIẾT (Detail Page) */
+.detail-header { background: var(--primary-color); color: white; padding: 60px 0 40px; text-align: center; margin-top: 60px; }
+.detail-header h1 { color: white; }
+.detail-layout { display: flex; gap: 40px; flex-wrap: wrap; margin-top: 40px; }
+.sidebar { flex: 1; min-width: 300px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); height: fit-content; }
+.main-content { flex: 2; min-width: 300px; }
+.section-box { background: white; padding: 25px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+.gallery { display: flex; gap: 10px; overflow-x: auto; }
+.gallery img { height: 150px; border-radius: 5px; }
+
+/* FORM LIÊN HỆ */
+.contact-form input, .contact-form textarea { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; }
+.contact-form button { background: var(--primary-color); color: white; border: none; padding: 10px 25px; cursor: pointer; border-radius: 5px; }
+
+/* FOOTER */
+footer { background: #222; color: #ccc; text-align: center; padding: 20px; margin-top: 50px; }
